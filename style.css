@@ -1,0 +1,85 @@
+/* Reset */
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #d7b7d6;
+}
+
+/* Fondo degradado moderno */
+.bg-gradient {
+    background: linear-gradient(135deg, #141E30, #243B55);
+    min-height: 100vh;
+    width: 100%;
+}
+
+/* Título */
+.title {
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.7);
+}
+
+/* Caja de color */
+.color-box {
+    height: 180px;
+    border-radius: 15px;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.5);
+}
+
+/* Tarjeta principal con efecto vidrio */
+.card {
+    background: rgba(255, 255, 255, 0.15); /* algo más visible sin tapar el degradado */
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Tarjeta de efecto vidrio para el recuadro */
+.glass-card {
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    margin-top: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* Sliders */
+input[type="range"] {
+    accent-color: #ff8a00;
+    width: 100%;
+}
+
+/* Cambiar color de slider según su color */
+.rojo-slider::-webkit-slider-thumb { background-color: red; }
+.verde-slider::-webkit-slider-thumb { background-color: green; }
+.azul-slider::-webkit-slider-thumb { background-color: blue; }
+
+/* Inputs numéricos */
+input[type="number"] {
+    border-radius: 10px;
+    text-align: center;
+    font-weight: 500;
+    background: rgba(255, 255, 255, 0.1);
+    color: #fff;
+    border: none;
+}
+
+/* Labels */
+.form-label {
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+    .card {
+        padding: 2rem 1rem;
+    }
+}
